@@ -42,6 +42,8 @@ public class RagNaif {
         return GoogleGenAiChatModel.builder()
                 .apiKey(lireCle("GEMINI_KEY"))
                 .modelName("gemini-3.5-flash-lite")
+                .logRequests(true)
+                .logResponses(true)
                 .build();
     }
 
